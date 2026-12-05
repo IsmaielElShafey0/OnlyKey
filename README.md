@@ -124,3 +124,7 @@ desktop.
 | `src/input.rs`    | Pointer moves, clicks, drags, scrolling                      |
 | `src/tray.rs`     | Tray icon and menu                                           |
 | `src/settings.rs` | Settings file and Start with Windows                         |
+
+## License
+
+Free for personal and other non-commercial use under the [PolyForm Noncommercial License 1.0.0](LICENSE.md). You may not sell it or use it for any commercial purpose.
